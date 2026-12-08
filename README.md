@@ -10,7 +10,7 @@ Independent / freelance project work first, then junior Python and QA/testing wo
 
 ## My portfolio
 
-🌐 **[melanie-kennon.github.io](https://melanie-kennon.github.io)** — 12 projects I built and ran myself, with screenshots.
+🌐 **[melanie-kennon.github.io](https://melanie-kennon.github.io)** — 36 projects I built and ran myself, with screenshots.
 
 ## What I build
 
@@ -22,6 +22,8 @@ Independent / freelance project work first, then junior Python and QA/testing wo
 - **Excel Budgeting & Variance Model** — budget vs. actual, variance, charts
 - **Inventory & Sales Database** and **Job Application Tracker** — Python + SQLite
 - **Swift iPhone Apps** — Expense Tracker, and a Weather Dashboard with live data and offline saving
+- **Business systems (DEMO)** — Custom CRM, Full E-Commerce Store, Project Management SaaS, Online Learning Platform, Property Management System, Multi-Vendor Marketplace, Restaurant Online Ordering, Custom ERP
+- **Enterprise platform demos** — Freelance Job Marketplace, Enterprise ERP Replacement, B2B Software Product, Core Business Operating System, Enterprise Business Platform, Multi-Tenant SaaS Platform
 
 ## Skills
 
